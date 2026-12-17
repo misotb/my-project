@@ -92,6 +92,8 @@ u⁺ = 2uⁿ − u⁻ + 0.25·(u[i+1][j] + u[i−1][j] + u[i][j+1] + u[i][j−1]
 
 ## Сборка и тесты
 
+Все команды выполняются из каталога `task3/` репозитория.
+
 ```sh
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build -j
