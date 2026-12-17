@@ -373,7 +373,7 @@ struct bench::impl {
       amplitude = std::max(amplitude, region_max[r]);
     }
     if (cfg.track_energy) {
-      energy.emplace_back(step, total_energy);
+      energy.emplace_back(step - 1, total_energy);
     }
 
     cur.swap(prev);

@@ -659,7 +659,7 @@ TEST(metrics_steps_done) {
   EXPECT_EQ(stats.threads, std::size_t{3});
   EXPECT_EQ(stats.regions, std::size_t{4});
   EXPECT_EQ(stats.energy.size(), std::size_t{7});
-  EXPECT_EQ(stats.energy.back().first, std::size_t{7});
+  EXPECT_EQ(stats.energy.back().first, std::size_t{6});
   EXPECT_TRUE(std::isfinite(stats.energy.back().second));
 }
 
