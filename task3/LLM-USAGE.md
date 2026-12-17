@@ -4,3 +4,9 @@
 |---|---|---|---|
 | 2026-12-18 | opencode/big-pickle | Проверить формулы персонализации для v = 2 и перевести их в значения конфигурации | Таблица «Мой вариант» в `README.md`: T=2, γ=0.15, G=0, W=clamp(hw,2,16), S=1, K=24 |
 | 2026-12-18 | opencode/big-pickle | Посчитать контрольный прогон 12×9 на 2 шага как калькулятор/таблицу (не код стенда) | Четыре значения КП и промежуточные члены в `README.md`, затем тест `control_run_v2` |
+| 2026-12-18 | opencode/big-pickle | Набросать API и структуру `bench`/`impl` с pimpl, барьером и completion-функцией | `include/wavebench/wavebench.hpp`, `src/wavebench.cpp`: `impl::execute`, `impl::on_phase_completed`, `impl::compute_region` |
+| 2026-12-18 | opencode/big-pickle | Объяснить, почему можно писать `u^{n+1}` поверх `u^{n-1}` и не гонять третий слой | Раздел «Численная часть» в `README.md`; проектирование `compute_region` (имя узла используется только его владельцем) |
+| 2026-12-18 | opencode/big-pickle | Помочь с минимальным заголовочным тестовым каркасом без внешних зависимостей | `tests/mini_test.hpp`: макросы `TEST/EXPECT_*`, реестр, раннер |
+| 2026-12-18 | opencode/big-pickle | Разобрать падения тестов: энергия, сходимость, ранний останов, продолжение run | Правки: `target_steps` вместо абсолютного лимита, гладкая мода в `energy_monotonic_v2`, второй слой в `convergence_standing_wave_fixed`, нулевая средняя в `early_stop_amplitude_v2` |
+| 2026-12-18 | opencode/big-pickle | Разобрать SEGV под TSAN после таймаута стресс-теста | `with_timeout()` теперь всегда делает `join`, лимит стресс-теста поднят до 400 с |
+| 2026-12-18 | opencode/big-pickle | Сформулировать разделы README про энергию, барьер и санитайзеры | Фактические числа дрейфа, обоснование `std::barrier`, инструкции ASan/TSAN в `README.md` |
