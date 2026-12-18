@@ -123,6 +123,12 @@ M=2 (CLOCK): каждое попадание в RAM выставляет бит 
 модельный oracle-тест (2000 операций × 3 seed), инъекция crashes.
 Все тесты проходят в Debug/Release и под ASan/UBSan.
 
+## CI
+
+GitHub Actions (`.github/workflows/ci.yml`) запускает на `push` и `pull_request`
+сборку и `ctest --output-on-failure` в двух конфигурациях: `Release` и `Debug`
+с `-DENABLE_SANITIZERS=ON` (ASan/UBSan).
+
 ## Известные ограничения
 
 - `read()` вытесненной метки сканирует файлы (корректно, но не O(1)).
