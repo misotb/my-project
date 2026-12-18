@@ -2,6 +2,10 @@
 
 Реализация задания 1: библиотека чтения/записи журналов измерений формата ЖИ-1.
 
+## CI
+
+В репозитории настроен GitHub Actions CI (`.github/workflows/ci.yml`): сборка и запуск тестов на Ubuntu (Release и Debug+ASan/UBSan).
+
 ## Сборка
 
 ```bash
