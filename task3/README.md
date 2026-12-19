@@ -90,6 +90,10 @@ u⁺ = 2uⁿ − u⁻ + 0.25·(u[i+1][j] + u[i−1][j] + u[i][j+1] + u[i][j−1]
 - Снимки K пишутся completion-функцией после подмены слоёв, до следующего шага,
   то есть вне параллельной части (C9 §3.3).
 
+## CI
+
+GitHub Actions (`.github/workflows/ci.yml`) запускает сборку и `ctest` на Ubuntu в двух конфигурациях: `Release` (`ENABLE_SANITIZERS=OFF`) и `Debug` (`ENABLE_SANITIZERS=ASAN`, address+undefined). Все команды workflow выполняются из каталога `task3/` репозитория.
+
 ## Сборка и тесты
 
 Все команды выполняются из каталога `task3/` репозитория.
